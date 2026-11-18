@@ -1,0 +1,41 @@
+# ---------- Secrets and local settings ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Python ----------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------- Data (large; everyone re-downloads it with download_data.py) ----------
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.zip
+*.csv.gz
+
+# ---------- Generated outputs ----------
+# Ignored by default. To commit a final figure/table for the report, use:
+#   git add -f results/fig_hotspot_map.png
+results/*
+!results/.gitkeep
+
+# ---------- Logs, databases, temp ----------
+*.log
+*.sqlite
+*.db
+*.part
+tmp/
+
+# ---------- Editors / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
