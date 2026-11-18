@@ -1,0 +1,24 @@
+# Secrets and local settings
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Data is large: never commit it (everyone downloads it with download_data.py)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated outputs (commit only the final ones you put in the report)
+results/*
+!results/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+pandas>=2.2,<4
+numpy>=1.26
+psycopg[binary]>=3.2
+python-dotenv>=1.0
+requests>=2.31
+scikit-learn>=1.4
+xgboost>=2.0
+statsmodels>=0.14
+matplotlib>=3.8
+psutil>=5.9
